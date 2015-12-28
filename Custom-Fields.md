@@ -17,5 +17,14 @@ This fetches the custom fields based on get_customfields, using prefetched or ca
 
 | argument | required? | datatype |
 |----------|-----------|----------|
-|field     |yes        |string \( field_id \| name \| display_as \)   |
+|field     |yes        |string \( `field_id` \| `name` \| `display_as` \)   |
 |value     |yes        |string    |
+Returns custom field as array or false.
+
+#####get_custom_field_type( $field, $value );
+
+| argument | required? | datatype |
+|----------|-----------|----------|
+|field     |yes        |string \( `field_id` \| `name` \| `display_as` \)   |
+|value     |yes        |string    |
+Returns field type as string, or false. Possible values are `select`, `radio`, `checkboxes`, `text`, `textarea`
