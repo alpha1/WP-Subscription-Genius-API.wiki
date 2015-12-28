@@ -10,6 +10,13 @@ If false, this function first looks for custom fields in $this->customfields, an
 |load_fresh|no         |bool      |
 Returns false or array of custom fields.
 
+#####create_field( $name, $display, $type, $allow_other = false );
+| argument | required? | datatype |
+|----------|-----------|----------|
+|name       |yes        |string    |
+|display    |yes        |string    |
+|type       |yes        |string ( `select` \| `radio` \| `checkboxes` \| `text` \| `textarea` \| )   |
+|allow_other|yes        |bool    |
 
 ##Helper Functions
 #####get_custom_field_by( $field, $value );
