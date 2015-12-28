@@ -7,7 +7,7 @@ Much of this project has already been written but will only be merged in as it i
 ####[Subscription Details](https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Subscription-Details)
 ####[Subscriber History](https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Subscriber-History)
 ####[Custom Fields](https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Custom-Fields)
-####[Publications]https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Publications
+####[Publications](https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Publications)
 ####[Mailing lists](https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Mailing-lists)
 ####[Bundles](https://github.com/alpha1/WP-Subscription-Genius-API/wiki/Bundles)
 
